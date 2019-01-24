@@ -1,5 +1,5 @@
 [Classical Mechanics](https://github.com/MentalN/scikit-CP/wiki/Classical-Mechanics)
 
-Electricity & Magnetism
+[Electricity & Magnetism](https://github.com/MentalN/scikit-CP/wiki/Electricity-&-Magnetism)
 
 Random Systems
