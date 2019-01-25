@@ -4,7 +4,7 @@ The Oscillator class, contained in the script oscillator.py, allows the user to 
 
 The Euler-Cromer numerical method is used for solving the oscillator.
 
-![](https://raw.githubusercontent.com/MentalN/scikit-CP/master/wiki/classicalMech/pic.jpg)
+![](https://github.com/MentalN/scikit-CP/blob/master/wiki/classicalMech/oscilator/pic.jpg)
 
 # Usage Example
 
@@ -15,7 +15,7 @@ m.oscillate(1000, 0.04)
 m.plot()
 ```
 
-![](https://github.com/MentalN/scikit-CP/blob/master/wiki/classicalMech/plot.jpg)
+![](https://github.com/MentalN/scikit-CP/blob/master/wiki/classicalMech/oscilator/plot.jpg)
 
 
 ```
@@ -25,4 +25,4 @@ m.oscillate(1000, 0.04)
 m.poincare_plot()
 ```
 
-![](https://github.com/MentalN/scikit-CP/blob/master/wiki/classicalMech/poincare.jpg)
+![](https://github.com/MentalN/scikit-CP/blob/master/wiki/classicalMech/oscilator/poincare.jpg)
