@@ -4,7 +4,7 @@ Documentation for the Classical Mechanics scripts directory classicalMech.
 Physical Objects:
 * [Oscillator](https://github.com/MentalN/scikit-CP/wiki/Oscillator)
 * Planet
-* Projectile
+* [Projectile](https://github.com/MentalN/scikit-CP/wiki/Projectile)
 
 Systems:
 * Projectile Collisions
