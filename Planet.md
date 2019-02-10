@@ -3,7 +3,7 @@ The Planet class, defined in the planet.py script, allows the user to simulate t
 
 # Numerical Method:
 
-![](Link for the math image)
+![](https://github.com/MentalN/scikit-CP/blob/master/wiki/classicalMech/planet/planet.png)
 
 # Usage Example:
 
@@ -16,4 +16,4 @@ sys.calc_system(10000, 0.001)
 sys.plot()
 ```
 
-![](Link for the plot sample)
+![](https://github.com/MentalN/scikit-CP/blob/master/wiki/classicalMech/planet/planet_example.png)
