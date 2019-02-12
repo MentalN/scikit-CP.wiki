@@ -8,4 +8,4 @@ Physical Objects:
 
 Systems:
 * Projectile Collisions
-* Solar System
+* [Solar System](https://github.com/MentalN/scikit-CP/wiki/Solar-System)
