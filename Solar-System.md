@@ -20,3 +20,7 @@ sys.calc_system(10000, 0.001)
 # Plot the system trajectories
 sys.plot()
 """
+
+![](https://github.com/MentalN/scikit-CP/blob/master/wiki/classicalMech/solar_system/solar_system_plot.png)
+
+Yep... this is the plot that was used as a logo for the project because it is pretty cool.
