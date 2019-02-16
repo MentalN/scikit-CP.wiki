@@ -1,4 +1,6 @@
-The class Substance, contained in the script diffusion.py, is used to simulate the random diffusion of a substance in 2d or 3d space.
+The class Substance, contained in the script diffusion.py, is used to simulate the random diffusion of a substance in 2d, and 3d.
+
+3D plotting is currently not supported.
 
 
 # Usage Example 2D
