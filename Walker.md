@@ -16,7 +16,7 @@ kanye.saw_2d(100)
 kanye.plot()
 
 ```
-![](https://github.com/MentalN/scikit-CP/blob/master/wiki/RandomSystems/walker/walker3d.jpg)
+![](https://github.com/MentalN/scikit-CP/blob/master/wiki/RandomSystems/walker/saw2d.jpg)
 
 
 # Usage Example - 3D:
@@ -26,7 +26,7 @@ sierra = Walker()
 sierra.walk_3d(100)
 sierra.plot()
 ```
-![](https://github.com/MentalN/scikit-CP/blob/master/wiki/RandomSystems/walker/saw2d.jpg)
+![](https://github.com/MentalN/scikit-CP/blob/master/wiki/RandomSystems/walker/walker3d.jpg)
 
 
 ```
