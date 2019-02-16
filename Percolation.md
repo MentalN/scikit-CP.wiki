@@ -3,6 +3,7 @@ The class Fluid, contained in the script percolation.py, allows the user to simu
 # Usage Example:
 
 Size of the lattice: 100
+
 Probability of particle at point x,y = 0.4
 
 ```
