@@ -4,7 +4,7 @@ Physical Objects:
 * [Cluster](https://github.com/MentalN/scikit-CP/wiki/Cluster)
 * [Diffusion](https://github.com/MentalN/scikit-CP/wiki/Diffusion)
 * [Percolation](https://github.com/MentalN/scikit-CP/wiki/Percolation)
-* Walker
+* [Walker](https://github.com/MentalN/scikit-CP/wiki/Percolation)
 
 Systems:
 * Random Walkers
