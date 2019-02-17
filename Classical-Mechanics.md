@@ -7,5 +7,5 @@ Physical Objects:
 * [Projectile](https://github.com/MentalN/scikit-CP/wiki/Projectile)
 
 Systems:
-* Projectile Collisions
+* [Projectile Collisions](https://github.com/MentalN/scikit-CP/wiki/Projectile-Collisions)
 * [Solar System](https://github.com/MentalN/scikit-CP/wiki/Solar-System)
