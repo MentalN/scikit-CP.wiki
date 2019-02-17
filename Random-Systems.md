@@ -7,4 +7,4 @@ Physical Objects:
 * [Walker](https://github.com/MentalN/scikit-CP/wiki/Percolation)
 
 Systems:
-* Random Walkers
+* [Random Walkers](https://github.com/MentalN/scikit-CP/wiki/Random-Walkers)
